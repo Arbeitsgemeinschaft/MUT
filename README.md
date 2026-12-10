@@ -1,12 +1,7 @@
+_„Kaum macht man’s richtig, schon funktioniert’s.“_
 
----
+# Organisierter MUT
 
-_„Kaum macht man’s richtig, schon funktioniert’s“_
+**Menschen → Unternehmung → Technologie**
 
-# Die MUT-Methode
-
-**Menschen → Unternehmertum → Technologie**
-
-Durch die richtige Reihenfolge _das Richtige_ auf die richtige Weise machen.
-
----
+Es wird leichter, das Richtige zu tun – sobald man es auf die richtige Weise macht.
